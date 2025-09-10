@@ -1,1 +1,1 @@
-Author-Sathwika Karnati
+Writing this from git bash
